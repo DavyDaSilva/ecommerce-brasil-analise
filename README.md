@@ -1,4 +1,4 @@
-# 🛒 Análise do Crescimento do E-commerce Brasileiro (2016–2025)
+# Análise do Crescimento do E-commerce Brasileiro (2016–2025)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
