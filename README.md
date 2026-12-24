@@ -65,44 +65,6 @@ ecommerce_projeto/
 └── README.md               # Documentação
 ```
 
----
-
-## 🚀 Como rodar
-
-**1. Clone o repositório**
-
-```bash
-git clone https://github.com/<seu-usuario>/<nome-do-repositorio>.git
-cd <nome-do-repositorio>
-```
-
-**2. (Opcional) Crie um ambiente virtual**
-
-```bash
-python -m venv .venv
-# Linux/macOS
-source .venv/bin/activate
-# Windows
-.venv\Scripts\activate
-```
-
-**3. Instale as dependências**
-
-```bash
-pip install -r requirements.txt
-```
-
-**4. Execute a análise**
-
-```bash
-python analise_ecommerce.py
-```
-
-O script imprime as estatísticas no terminal e salva o gráfico em `grafico_ecommerce.png`.
-
-> 💡 Execute o comando a partir da pasta do projeto, pois o script lê `dados_ecommerce.csv` e salva o PNG no diretório atual.
-
----
 
 ## 📈 Resultados principais
 
